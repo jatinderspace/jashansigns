@@ -1,0 +1,79 @@
+[
+  {
+    "name": "Test User UfKoyV",
+    "email": "testuser@example.com",
+    "phone": "778-555-1234",
+    "service": null,
+    "message": "This is a test message to verify email functionality.",
+    "id": "de254f58-82b3-400c-8807-b342ffb14cd3",
+    "createdAt": "2026-01-27T17:30:13.697Z",
+    "timestamp": "2026-01-27T17:30:13.697Z",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  {
+    "name": "Test User b8X5RP",
+    "email": "test@example.com",
+    "phone": null,
+    "service": null,
+    "message": "Testing the contact form submission",
+    "id": "e5c0a264-b861-42c3-8a76-ee9e73797532",
+    "createdAt": "2026-01-28T05:29:18.203Z",
+    "timestamp": "2026-01-28T05:29:18.203Z",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  {
+    "name": "Test User",
+    "email": "test@example.com",
+    "message": "Test email delivery",
+    "id": "2f7048a3-bd60-4223-acdb-1b1bdafc5a4e",
+    "phone": null,
+    "service": null,
+    "createdAt": "2026-01-28T05:46:45.952Z",
+    "timestamp": "2026-01-28T05:46:45.953Z",
+    "userAgent": "curl/8.14.1"
+  },
+  {
+    "name": "Email Test",
+    "email": "test@example.com",
+    "message": "Testing Resend email delivery to jatindersingh69101@gmail.com",
+    "id": "9310823f-faa8-43d1-885e-a9f72958cf3a",
+    "phone": null,
+    "service": null,
+    "createdAt": "2026-01-28T05:47:22.476Z",
+    "timestamp": "2026-01-28T05:47:22.477Z",
+    "userAgent": "curl/8.14.1"
+  },
+  {
+    "name": "Email Test",
+    "email": "test@example.com",
+    "message": "Testing Resend email delivery - this should now work!",
+    "id": "c2183d40-23f2-48f9-b535-404033e526ab",
+    "phone": null,
+    "service": null,
+    "createdAt": "2026-01-28T05:47:44.498Z",
+    "timestamp": "2026-01-28T05:47:44.498Z",
+    "userAgent": "curl/8.14.1"
+  },
+  {
+    "name": "Email Test Success",
+    "email": "customer@example.com",
+    "message": "This email should be delivered to singhj178@cnc.bc.ca - testing Resend integration!",
+    "id": "b91c18f2-ec5e-4027-8bd1-f37eceeb7cb9",
+    "phone": null,
+    "service": null,
+    "createdAt": "2026-01-28T05:56:29.603Z",
+    "timestamp": "2026-01-28T05:56:29.604Z",
+    "userAgent": "curl/8.14.1"
+  },
+  {
+    "name": "Test Contact ygLPGJ",
+    "email": "contact@test.com",
+    "phone": null,
+    "service": null,
+    "message": "Testing the contact form email delivery",
+    "id": "4a635521-8805-4eba-bef0-c66e66a835fd",
+    "createdAt": "2026-01-28T05:57:44.945Z",
+    "timestamp": "2026-01-28T05:57:44.945Z",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  }
+]
